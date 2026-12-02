@@ -60,7 +60,7 @@ Six layout formats are available in the extension settings. See [docs/card-layou
 | Story | 1080 × 1920 | Instagram Stories, TikTok |
 | Banner | 1500 × 750 | Twitter header |
 
-For 1-4 films, each layout uses a fixed canvas size with posters and text arranged to fill the space. For 5-20 films, the canvas height grows dynamically to fit additional rows.
+For 1-4 films, each layout uses a fixed canvas size with posters and text arranged to fill the space. For 5-20 films, only Landscape grows: its height follows the rows. Every other layout stays its stated size and fits the poster grid to the frame, moving the rating onto the poster and dropping the title, year and date when the posters would otherwise be too small for text.
 
 Review cards use a separate layout system: landscape has dynamic height with poster beside text, story uses a stacked layout (poster above text), and all others use a fixed-height side-by-side layout that clips long reviews.
 
